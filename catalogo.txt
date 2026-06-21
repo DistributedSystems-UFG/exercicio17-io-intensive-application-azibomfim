@@ -1,0 +1,10 @@
+1001;Mouse Sem Fio;79.90
+1002;Teclado Mecanico;249.50
+1003;Monitor 24 Polegadas;899.00
+1004;Headset Gamer;189.90
+1005;Webcam Full HD;159.00
+1006;SSD 480GB;229.90
+1007;Memoria RAM 8GB;179.00
+1008;Cadeira Gamer;1099.00
+1009;Mousepad Grande;49.90
+1010;Hub USB-C;89.90
